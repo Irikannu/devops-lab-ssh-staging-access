@@ -6,6 +6,9 @@
 | **Cost** | free |
 | **You need** | Your Ubuntu environment (WSL or OrbStack machine) with sudo |
 
+> [!TIP]
+> **Read this the day before:** [`before.pdf`](before.pdf) is one page with the problem, the steps, the key ideas and the traps of this lab. It takes five minutes.
+
 ## How this lab works
 
 1. **Fork** this repository to your own GitHub account (button at the top right).
@@ -28,7 +31,7 @@
 
 ## 🎬 The situation
 
-<p align="center"><img src="assets/gifs/situation.gif?v=a0bb4376" width="300" alt="A key travels from the laptop to the server and is refused because of bad modes on the ssh folder, then accepted after chmod 700"></p>
+<p align="center"><img src="assets/gifs/situation.gif?v=8660afd8" width="300" alt="A key travels from the laptop to the server and is refused because of bad modes on the ssh folder, then accepted after chmod 700"></p>
 
 On your first day, your mentor gives you access to the staging server the old way: a password on a sticky note. Today you do what every engineer does: get proper access with a **key**, then close the door so nobody can use a password. The session has two acts: in **Act 1** you get in with a key (and find out why it is refused at first); in **Act 2** you lock the door and ship a release.
 
